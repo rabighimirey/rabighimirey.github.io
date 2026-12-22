@@ -1,0 +1,55 @@
+@font-face {
+  font-family: Archivo;
+  src: url("fonts/archivo.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+
+:root { --marigold: #ffb200; --ink: #1d1a4b; --soft: #55527c; --line: #cfcee2; }
+
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 1.0625rem/1.6 Archivo, Arial, sans-serif; color: var(--ink); background: #fff; min-height: 100vh; display: flex; flex-direction: column; }
+.container { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+h1 { font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 850; font-stretch: 118%; line-height: 1.05; text-wrap: balance; }
+h2 { font-size: 1.25rem; line-height: 1.3; }
+
+/* Opening page and 404 page */
+.opening { background: var(--marigold); }
+.opening main { padding: 1.5rem 0 4rem; }
+.big { font-size: min(40vw, 27rem); font-weight: 900; font-stretch: 125%; line-height: .85; letter-spacing: -.045em; margin: .06em 0 .1em -.012em; }
+.intro { display: grid; grid-template-columns: 1.6fr 1fr; gap: 2.5rem 5rem; }
+.role { font-size: 1.2rem; margin-top: .5rem; }
+.opening .soon { margin-top: 1.5rem; }
+.intro nav a { display: block; padding: .5rem 0; border-bottom: 2px solid; font-weight: 650; text-decoration: none; }
+.intro nav a:hover { background: var(--ink); color: var(--marigold); padding-left: .75rem; }
+
+/* Inside pages */
+header { background: var(--marigold); }
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding: 1.1rem 0; }
+.name { font-weight: 850; font-stretch: 118%; text-decoration: none; }
+.bar nav { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; }
+.bar nav a { text-decoration: none; }
+.bar nav a:hover, .bar nav [aria-current] { text-decoration: underline; text-decoration-thickness: 3px; }
+body:not(.opening) main { flex: 1; padding: 4.5rem 0; }
+.content { margin-top: 2.5rem; max-width: 44rem; }
+.content > p + p { margin-top: 1.1rem; }
+.lead { font-size: 1.35rem; line-height: 1.45; }
+.rows { list-style: none; padding: 0; }
+.rows li { padding: 1.2rem 0; border-top: 1px solid var(--line); }
+.rows p { color: var(--soft); }
+.links a { font-size: 1.35rem; font-weight: 700; }
+
+/* The message shown on every page */
+.soon { font-size: clamp(1.35rem, 3vw, 2rem); font-weight: 750; line-height: 1.25; text-wrap: balance; }
+.button { display: inline-block; margin-top: 1.5rem; padding: .8rem 1.3rem; background: var(--ink); color: #fff; font-weight: 650; text-decoration: none; }
+.button:hover { text-decoration: underline; }
+footer { background: var(--ink); color: #fff; padding: 3rem 0; }
+footer .button { background: var(--marigold); color: var(--ink); }
+
+@media (max-width: 46rem) {
+  .intro { grid-template-columns: 1fr; }
+  body:not(.opening) main { padding: 3rem 0; }
+}
