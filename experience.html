@@ -4,10 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Experience | Rabi Ghimire</title>
-  <meta name="description" content="Experience: Rabi Ghimire, penetration tester in Kathmandu, Nepal.">
+  <meta name="description" content="Experience: Rabi Ghimire, Security Engineer in Kathmandu, Nepal.">
   <link rel="canonical" href="https://rabighimire404.com.np/experience.html">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .jobs { max-width: none; }
+    .content:has(.jobs) { max-width: none; }
+    .jobs li { display: grid; grid-template-columns: 15rem 1fr; gap: .5rem 3rem; padding: 1.75rem 0; }
+    .jobs h2 { font-size: 1.45rem; }
+    .date, .company { font-weight: 650; }
+    .rows .date, .rows .company, .rows .did { color: var(--ink); }
+    .did { margin-top: .6rem; max-width: 40rem; }
+    @media (max-width: 46rem) { .jobs li { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
   <header>
@@ -28,20 +38,23 @@
   <main class="container">
     <h1>Experience</h1>
     <div class="content">
-      <ol class="rows">
-        <li><h2>DevOps Engineer</h2><p>NFS Innovation, Nov 2022 to Aug 2024</p></li>
-        <li><h2>Network Penetration Tester</h2><p>Eminence Ways, Jun 2022 to Oct 2022</p></li>
-        <li><h2>IS Audit and Penetration Tester</h2><p>Biz Serve IT, Jan 2022 to Jun 2022</p></li>
-        <li><h2>Associate Penetration Tester</h2><p>iLyfe Technology, Jul 2020 to Dec 2021. Joined as a trainee and was promoted after six months.</p></li>
-      </ol>
-    </div>
-  </main>
-
-  <footer>
-    <div class="container">
-      <p class="soon">The rest of the story will be released soon.</p>
-      <a class="button" href="skills.html">Next page: Skills</a>
-    </div>
-  </footer>
-</body>
-</html>
+      <ol class="rows jobs">
+        <li>
+          <div><p class="date">Dec 2026 to present</p><p>Kathmandu, Nepal<br>On-site</p></div>
+          <div><h2>Security Engineer</h2><p class="company">Camfrey Labs</p></div>
+        </li>
+        <li>
+          <div><p class="date">Jul 2026 to Dec 2026</p><p>Niagara, Ontario, Canada<br>Remote</p></div>
+          <div><h2>Customer Technical Support</h2><p class="company">Concentrix</p><p class="did">Helped customers solve technical problems by phone, chat and email, and tracked each case in Zendesk.</p></div>
+        </li>
+        <li>
+          <div><p class="date">Nov 2022 to Jun 2024</p><p>Kathmandu, Nepal<br>Hybrid</p></div>
+          <div><h2>DevSecOps</h2><p class="company">NFS Innovations Pvt. Ltd.</p><p class="did">Worked on CI/CD pipelines, AWS, Docker and Kubernetes, along with monitoring and Linux operations.</p></div>
+        </li>
+        <li>
+          <div><p class="date">Jun 2022 to Oct 2022</p><p>Kathmandu, Nepal<br>On-site</p></div>
+          <div><h2>Network Penetration Tester</h2><p class="company">Eminence Ways</p><p class="did">Focused mainly on network penetration testing. Also tested web, API and mobile applications, checked systems for security hygiene and prepared reports.</p></div>
+        </li>
+        <li>
+          <div><p class="date">Jan 2022 to Jun 2022</p><p>Kathmandu, Nepal<br>Hybrid</p></div>
+          <div><h2>Penetration
